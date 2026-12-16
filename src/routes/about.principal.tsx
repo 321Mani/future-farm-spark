@@ -28,8 +28,8 @@ function Principal() {
           <div className="rounded-3xl overflow-hidden shadow-glow border bg-card aspect-[4/4] grid place-items-center bg-gradient-soft">
             <img src={principal} alt="Principal" className="mx-auto h-full w-full object-cover" />
             <div className="text-center p-8">
-              <div className="mt-6 font-display text-xl font-bold">Dr.S.Parthiban, M.Sc.(Hort.)., Ph.D.,</div>
-              <div className="text-sm text-muted-foreground mt-1">Mobile No.: 9597927311</div>
+              <div className="mt-6 font-display text-xl font-bold">Dr. P. Masilamani.,</div>
+              {/* <div className="text-sm text-muted-foreground mt-1">Mobile No.: 9597927311</div> */}
               <div className="text-xs text-primary mt-1">Mail : deaniiat@tnau.ac.in</div>
             </div>
           </div>
@@ -51,30 +51,21 @@ function Principal() {
         </div>
 
         <article className="space-y-5 text-foreground/85 leading-relaxed text-lg">
-          <h2 className="font-display text-3xl font-bold text-foreground">A message from the Principal</h2>
+          <h2 className="font-display text-3xl font-bold text-foreground">About the Principal</h2>
           <p>
-            Welcome to IIAT — an institute where agriculture is taught not as a subject,
-            but as a living discipline that touches food, ecology, economy and society.
-            As Principal, I take great pride in leading a faculty that is deeply
-            committed to academic rigour, scientific inquiry and the personal growth of
-            every student who walks through our gates.
+            Dr. P. Masilamani is an accomplished agricultural scientist, academician and institutional administrator with extensive experience in agricultural education, research and academic leadership. He holds a Ph.D. in Seed Science & Technology from Tamil Nadu Agricultural University (TNAU), along with an MBA in Marketing from Tamil Nadu Open University. His area of specialization is Seed Dormancy and Tree Seed Technology. He began his professional career as a Scientist at the Central Potato Research Institute (CPRI), Indian Council of Agricultural Research (ICAR), Shimla, Himachal Pradesh, during 1997. Subsequently, he joined Tamil Nadu Agricultural University, where he served in various academic capacities
           </p>
           <p>
-            Our curriculum follows the standards set by Tamil Nadu Agricultural
-            University and the Indian Council of Agricultural Research. But what makes
-            IIAT distinctive is how we deliver it — every theoretical concept is paired
-            with field practice, every research idea finds its way to a working plot,
-            and every student is mentored individually.
+            During his distinguished career at TNAU, he has served in several important academic and administrative positions, including Dean of Anbil Dharmalingam Agricultural College and Research Institute, Tiruchirappalli; Dean-in-Charge of Horticultural College and Research Institute for Women, Tiruchirappalli; Professor and Head of Department of Basic Engineering and Applied Sciences, Agricultural Engineering College and Research Institute, Kumulur and Director of the National Seed Research and Training Centre (NSRTC), Varanasi, under the Ministry of Agriculture and Farmers' Welfare,Government of India.
           </p>
           <p>
-            We focus equally on outcomes — academic excellence, placement readiness,
-            entrepreneurial confidence and value-based citizenship. Our alumni today
-            serve as agricultural officers, scientists, agribusiness leaders, and
-            change-makers across rural India.
+            His research contributions include 170 research publications, seven books, 33 book chapters and 51 popular articles and 65 papers presented at national and international conferences. His contributions extend to agricultural technology development, including three farm implements, three crop varieties, one seed propagation technology and four design patents. These developments reflect his commitment to translating scientific research into practical agricultural applications. He has also contributed to numerous research projects, technology development initiatives, seed research programmes and academic activities. His notable recognitions include the TNAU Best Researcher Award (2012), Best Seed Production Scientist Award (2014), Scientist of Excellence in Niche Area Award (2019) in recognition of his contributions to teak seed research and development,, Eminent Scientist Award (2024) and several other academic and research honours.
           </p>
           <p>
-            I encourage every aspiring agriculturist to consider IIAT as their academic
-            home — and our team will work alongside you, every step of the way.
+            Beyond his research and academic responsibilities, he has actively contributed to scientific committees, professional training programmes and the organization of national and international conferences. He has served as a member of the Academic Council, Board of Studies and Dean’s Committee of TNAU. He is also a Member of the Research Advisory Group of the Institute of Forest Genetics and Tree Breeding (IFGTB), ICFRE, Ministry of Environment, Forests and Climate Change, Government of India, Coimbatore, for the period 2026–2028. His international academic exposure includes visits to Israel and the Netherlands.
+          </p>
+          <p>
+            With his extensive experience in agricultural science, research management, technology development and academic administration, Dr. P. Masilamani brings a wealth of knowledge and leadership to Imayam Institute of Agriculture & Technology, Thuraiyur. His vision is to strengthen agricultural education, encourage research and innovation, promote entrepreneurship and nurture competent, ethical and socially responsible agricultural graduates who can contribute to the sustainable development of Indian agriculture.
           </p>
           {/* <p className="font-display text-xl text-primary pt-4">
             <span className="font-bold">Dr. P. Kumar</span>
