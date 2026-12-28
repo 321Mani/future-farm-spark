@@ -9,85 +9,65 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TimelineRouteImport } from './routes/timeline'
-import { Route as LocationRouteImport } from './routes/location'
-import { Route as GalleryRouteImport } from './routes/gallery'
-import { Route as FacultyRouteImport } from './routes/faculty'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as BlogRouteImport } from './routes/blog'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BlogRouteImport } from './routes/blog'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FacultyRouteImport } from './routes/faculty'
+import { Route as GalleryRouteImport } from './routes/gallery'
+import { Route as LocationRouteImport } from './routes/location'
+import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as AboutIndexRouteImport } from './routes/about.index'
-import { Route as LifeSportsRouteImport } from './routes/life.sports'
-import { Route as LifePlacementRouteImport } from './routes/life.placement'
-import { Route as LifeNewsletterRouteImport } from './routes/life.newsletter'
-import { Route as LifeLaboratoriesRouteImport } from './routes/life.laboratories'
-import { Route as LifeHostelRouteImport } from './routes/life.hostel'
-import { Route as LifeFeePaymentRouteImport } from './routes/life.fee-payment'
-import { Route as LifeEventsRouteImport } from './routes/life.events'
-import { Route as LifeEventPhotosRouteImport } from './routes/life.event-photos'
-import { Route as LifeCulturalsRouteImport } from './routes/life.culturals'
-import { Route as FarmsWeatherRouteImport } from './routes/farms.weather'
-import { Route as FarmsSouthRouteImport } from './routes/farms.south'
-import { Route as FarmsSeedProductionRouteImport } from './routes/farms.seed-production'
-import { Route as FarmsNorthRouteImport } from './routes/farms.north'
-import { Route as FarmsLivestockRouteImport } from './routes/farms.livestock'
-import { Route as FarmsHorticultureRouteImport } from './routes/farms.horticulture'
-import { Route as FarmsForestCropsRouteImport } from './routes/farms.forest-crops'
-import { Route as FacultyRajakumariMalligaRouteImport } from './routes/faculty_.rajakumari-malliga'
-import { Route as DivisionsSocialScienceRouteImport } from './routes/divisions.social-science'
-import { Route as DivisionsPlantProtectionRouteImport } from './routes/divisions.plant-protection'
-import { Route as DivisionsHorticultureRouteImport } from './routes/divisions.horticulture'
-import { Route as DivisionsCropManagementRouteImport } from './routes/divisions.crop-management'
-import { Route as DivisionsCropImprovementRouteImport } from './routes/divisions.crop-improvement'
-import { Route as DivisionsAgricultureEngineeringRouteImport } from './routes/divisions.agriculture-engineering'
-import { Route as BlogDetailsSlugRouteImport } from './routes/blog-details.$slug'
-import { Route as AcademicsYogaRouteImport } from './routes/academics.yoga'
-import { Route as AcademicsSportsRouteImport } from './routes/academics.sports'
-import { Route as AcademicsSmartClassRouteImport } from './routes/academics.smart-class'
-import { Route as AcademicsRulesRegulationRouteImport } from './routes/academics.rules-regulation'
-import { Route as AcademicsPhysicalEducationRouteImport } from './routes/academics.physical-education'
-import { Route as AcademicsNssRouteImport } from './routes/academics.nss'
-import { Route as AcademicsLibraryRouteImport } from './routes/academics.library'
-import { Route as AcademicsExamPatternRouteImport } from './routes/academics.exam-pattern'
-import { Route as AcademicsCoursesRouteImport } from './routes/academics.courses'
-import { Route as AcademicsCourseSyllabusRouteImport } from './routes/academics.course-syllabus'
-import { Route as AcademicsComputerCenterRouteImport } from './routes/academics.computer-center'
-import { Route as AcademicsAcademicCalendarRouteImport } from './routes/academics.academic-calendar'
-import { Route as AboutVisionMissionRouteImport } from './routes/about.vision-mission'
-import { Route as AboutStudentGrievianceRouteImport } from './routes/about.student-grieviance'
-import { Route as AboutSexualHarassmentRouteImport } from './routes/about.sexual-harassment'
-import { Route as AboutPrincipalRouteImport } from './routes/about.principal'
-import { Route as AboutMdirectorRouteImport } from './routes/about.mdirector'
-import { Route as AboutIcarRouteImport } from './routes/about.icar'
-import { Route as AboutHostelExecutiveRouteImport } from './routes/about.hostel-executive'
-import { Route as AboutChairmanRouteImport } from './routes/about.chairman'
-import { Route as AboutBoardOfStudiesRouteImport } from './routes/about.board-of-studies'
-import { Route as AboutApprovalsRouteImport } from './routes/about.approvals'
 import { Route as AboutAntiRaggingRouteImport } from './routes/about.anti-ragging'
+import { Route as AboutApprovalsRouteImport } from './routes/about.approvals'
+import { Route as AboutBoardOfStudiesRouteImport } from './routes/about.board-of-studies'
+import { Route as AboutChairmanRouteImport } from './routes/about.chairman'
+import { Route as AboutHostelExecutiveRouteImport } from './routes/about.hostel-executive'
+import { Route as AboutIcarRouteImport } from './routes/about.icar'
+import { Route as AboutMdirectorRouteImport } from './routes/about.mdirector'
+import { Route as AboutPrincipalRouteImport } from './routes/about.principal'
+import { Route as AboutSexualHarassmentRouteImport } from './routes/about.sexual-harassment'
+import { Route as AboutStudentGrievianceRouteImport } from './routes/about.student-grieviance'
+import { Route as AboutVisionMissionRouteImport } from './routes/about.vision-mission'
+import { Route as AcademicsAcademicCalendarRouteImport } from './routes/academics.academic-calendar'
+import { Route as AcademicsComputerCenterRouteImport } from './routes/academics.computer-center'
+import { Route as AcademicsCourseSyllabusRouteImport } from './routes/academics.course-syllabus'
+import { Route as AcademicsCoursesRouteImport } from './routes/academics.courses'
+import { Route as AcademicsExamPatternRouteImport } from './routes/academics.exam-pattern'
+import { Route as AcademicsLibraryRouteImport } from './routes/academics.library'
+import { Route as AcademicsNssRouteImport } from './routes/academics.nss'
+import { Route as AcademicsPhysicalEducationRouteImport } from './routes/academics.physical-education'
+import { Route as AcademicsRulesRegulationRouteImport } from './routes/academics.rules-regulation'
+import { Route as AcademicsSmartClassRouteImport } from './routes/academics.smart-class'
+import { Route as AcademicsSportsRouteImport } from './routes/academics.sports'
+import { Route as AcademicsYogaRouteImport } from './routes/academics.yoga'
+import { Route as BlogDetailsSlugRouteImport } from './routes/blog-details.$slug'
+import { Route as DivisionsAgricultureEngineeringRouteImport } from './routes/divisions.agriculture-engineering'
+import { Route as DivisionsCropImprovementRouteImport } from './routes/divisions.crop-improvement'
+import { Route as DivisionsCropManagementRouteImport } from './routes/divisions.crop-management'
+import { Route as DivisionsHorticultureRouteImport } from './routes/divisions.horticulture'
+import { Route as DivisionsPlantProtectionRouteImport } from './routes/divisions.plant-protection'
+import { Route as DivisionsSocialScienceRouteImport } from './routes/divisions.social-science'
+import { Route as FacultyRajakumariMalligaRouteImport } from './routes/faculty_.rajakumari-malliga'
+import { Route as FarmsForestCropsRouteImport } from './routes/farms.forest-crops'
+import { Route as FarmsHorticultureRouteImport } from './routes/farms.horticulture'
+import { Route as FarmsLivestockRouteImport } from './routes/farms.livestock'
+import { Route as FarmsNorthRouteImport } from './routes/farms.north'
+import { Route as FarmsSeedProductionRouteImport } from './routes/farms.seed-production'
+import { Route as FarmsSouthRouteImport } from './routes/farms.south'
+import { Route as FarmsWeatherRouteImport } from './routes/farms.weather'
+import { Route as LifeCulturalsRouteImport } from './routes/life.culturals'
+import { Route as LifeEventPhotosRouteImport } from './routes/life.event-photos'
+import { Route as LifeEventsRouteImport } from './routes/life.events'
+import { Route as LifeFeePaymentRouteImport } from './routes/life.fee-payment'
+import { Route as LifeHostelRouteImport } from './routes/life.hostel'
+import { Route as LifeLaboratoriesRouteImport } from './routes/life.laboratories'
+import { Route as LifeNewsletterRouteImport } from './routes/life.newsletter'
+import { Route as LifePlacementRouteImport } from './routes/life.placement'
+import { Route as LifeSportsRouteImport } from './routes/life.sports'
 
-const TimelineRoute = TimelineRouteImport.update({
-  id: '/timeline',
-  path: '/timeline',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationRoute = LocationRouteImport.update({
-  id: '/location',
-  path: '/location',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GalleryRoute = GalleryRouteImport.update({
-  id: '/gallery',
-  path: '/gallery',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FacultyRoute = FacultyRouteImport.update({
-  id: '/faculty',
-  path: '/faculty',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogRoute = BlogRouteImport.update({
@@ -95,9 +75,29 @@ const BlogRoute = BlogRouteImport.update({
   path: '/blog',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacultyRoute = FacultyRouteImport.update({
+  id: '/faculty',
+  path: '/faculty',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationRoute = LocationRouteImport.update({
+  id: '/location',
+  path: '/location',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TimelineRoute = TimelineRouteImport.update({
+  id: '/timeline',
+  path: '/timeline',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutIndexRoute = AboutIndexRouteImport.update({
@@ -105,185 +105,59 @@ const AboutIndexRoute = AboutIndexRouteImport.update({
   path: '/about/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifeSportsRoute = LifeSportsRouteImport.update({
-  id: '/life/sports',
-  path: '/life/sports',
+const AboutAntiRaggingRoute = AboutAntiRaggingRouteImport.update({
+  id: '/about/anti-ragging',
+  path: '/about/anti-ragging',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifePlacementRoute = LifePlacementRouteImport.update({
-  id: '/life/placement',
-  path: '/life/placement',
+const AboutApprovalsRoute = AboutApprovalsRouteImport.update({
+  id: '/about/approvals',
+  path: '/about/approvals',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifeNewsletterRoute = LifeNewsletterRouteImport.update({
-  id: '/life/newsletter',
-  path: '/life/newsletter',
+const AboutBoardOfStudiesRoute = AboutBoardOfStudiesRouteImport.update({
+  id: '/about/board-of-studies',
+  path: '/about/board-of-studies',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifeLaboratoriesRoute = LifeLaboratoriesRouteImport.update({
-  id: '/life/laboratories',
-  path: '/life/laboratories',
+const AboutChairmanRoute = AboutChairmanRouteImport.update({
+  id: '/about/chairman',
+  path: '/about/chairman',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifeHostelRoute = LifeHostelRouteImport.update({
-  id: '/life/hostel',
-  path: '/life/hostel',
+const AboutHostelExecutiveRoute = AboutHostelExecutiveRouteImport.update({
+  id: '/about/hostel-executive',
+  path: '/about/hostel-executive',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifeFeePaymentRoute = LifeFeePaymentRouteImport.update({
-  id: '/life/fee-payment',
-  path: '/life/fee-payment',
+const AboutIcarRoute = AboutIcarRouteImport.update({
+  id: '/about/icar',
+  path: '/about/icar',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifeEventsRoute = LifeEventsRouteImport.update({
-  id: '/life/events',
-  path: '/life/events',
+const AboutMdirectorRoute = AboutMdirectorRouteImport.update({
+  id: '/about/mdirector',
+  path: '/about/mdirector',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifeEventPhotosRoute = LifeEventPhotosRouteImport.update({
-  id: '/life/event-photos',
-  path: '/life/event-photos',
+const AboutPrincipalRoute = AboutPrincipalRouteImport.update({
+  id: '/about/principal',
+  path: '/about/principal',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LifeCulturalsRoute = LifeCulturalsRouteImport.update({
-  id: '/life/culturals',
-  path: '/life/culturals',
+const AboutSexualHarassmentRoute = AboutSexualHarassmentRouteImport.update({
+  id: '/about/sexual-harassment',
+  path: '/about/sexual-harassment',
   getParentRoute: () => rootRouteImport,
 } as any)
-const FarmsWeatherRoute = FarmsWeatherRouteImport.update({
-  id: '/farms/weather',
-  path: '/farms/weather',
+const AboutStudentGrievianceRoute = AboutStudentGrievianceRouteImport.update({
+  id: '/about/student-grieviance',
+  path: '/about/student-grieviance',
   getParentRoute: () => rootRouteImport,
 } as any)
-const FarmsSouthRoute = FarmsSouthRouteImport.update({
-  id: '/farms/south',
-  path: '/farms/south',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FarmsSeedProductionRoute = FarmsSeedProductionRouteImport.update({
-  id: '/farms/seed-production',
-  path: '/farms/seed-production',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FarmsNorthRoute = FarmsNorthRouteImport.update({
-  id: '/farms/north',
-  path: '/farms/north',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FarmsLivestockRoute = FarmsLivestockRouteImport.update({
-  id: '/farms/livestock',
-  path: '/farms/livestock',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FarmsHorticultureRoute = FarmsHorticultureRouteImport.update({
-  id: '/farms/horticulture',
-  path: '/farms/horticulture',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FarmsForestCropsRoute = FarmsForestCropsRouteImport.update({
-  id: '/farms/forest-crops',
-  path: '/farms/forest-crops',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FacultyRajakumariMalligaRoute =
-  FacultyRajakumariMalligaRouteImport.update({
-    id: '/faculty_/rajakumari-malliga',
-    path: '/faculty/rajakumari-malliga',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const DivisionsSocialScienceRoute = DivisionsSocialScienceRouteImport.update({
-  id: '/divisions/social-science',
-  path: '/divisions/social-science',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DivisionsPlantProtectionRoute =
-  DivisionsPlantProtectionRouteImport.update({
-    id: '/divisions/plant-protection',
-    path: '/divisions/plant-protection',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const DivisionsHorticultureRoute = DivisionsHorticultureRouteImport.update({
-  id: '/divisions/horticulture',
-  path: '/divisions/horticulture',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DivisionsCropManagementRoute = DivisionsCropManagementRouteImport.update({
-  id: '/divisions/crop-management',
-  path: '/divisions/crop-management',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DivisionsCropImprovementRoute =
-  DivisionsCropImprovementRouteImport.update({
-    id: '/divisions/crop-improvement',
-    path: '/divisions/crop-improvement',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const DivisionsAgricultureEngineeringRoute =
-  DivisionsAgricultureEngineeringRouteImport.update({
-    id: '/divisions/agriculture-engineering',
-    path: '/divisions/agriculture-engineering',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const BlogDetailsSlugRoute = BlogDetailsSlugRouteImport.update({
-  id: '/blog-details/$slug',
-  path: '/blog-details/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsYogaRoute = AcademicsYogaRouteImport.update({
-  id: '/academics/yoga',
-  path: '/academics/yoga',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsSportsRoute = AcademicsSportsRouteImport.update({
-  id: '/academics/sports',
-  path: '/academics/sports',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsSmartClassRoute = AcademicsSmartClassRouteImport.update({
-  id: '/academics/smart-class',
-  path: '/academics/smart-class',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsRulesRegulationRoute =
-  AcademicsRulesRegulationRouteImport.update({
-    id: '/academics/rules-regulation',
-    path: '/academics/rules-regulation',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const AcademicsPhysicalEducationRoute =
-  AcademicsPhysicalEducationRouteImport.update({
-    id: '/academics/physical-education',
-    path: '/academics/physical-education',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const AcademicsNssRoute = AcademicsNssRouteImport.update({
-  id: '/academics/nss',
-  path: '/academics/nss',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsLibraryRoute = AcademicsLibraryRouteImport.update({
-  id: '/academics/library',
-  path: '/academics/library',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsExamPatternRoute = AcademicsExamPatternRouteImport.update({
-  id: '/academics/exam-pattern',
-  path: '/academics/exam-pattern',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsCoursesRoute = AcademicsCoursesRouteImport.update({
-  id: '/academics/courses',
-  path: '/academics/courses',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsCourseSyllabusRoute = AcademicsCourseSyllabusRouteImport.update({
-  id: '/academics/course-syllabus',
-  path: '/academics/course-syllabus',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AcademicsComputerCenterRoute = AcademicsComputerCenterRouteImport.update({
-  id: '/academics/computer-center',
-  path: '/academics/computer-center',
+const AboutVisionMissionRoute = AboutVisionMissionRouteImport.update({
+  id: '/about/vision-mission',
+  path: '/about/vision-mission',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AcademicsAcademicCalendarRoute =
@@ -292,59 +166,185 @@ const AcademicsAcademicCalendarRoute =
     path: '/academics/academic-calendar',
     getParentRoute: () => rootRouteImport,
   } as any)
-const AboutVisionMissionRoute = AboutVisionMissionRouteImport.update({
-  id: '/about/vision-mission',
-  path: '/about/vision-mission',
+const AcademicsComputerCenterRoute = AcademicsComputerCenterRouteImport.update({
+  id: '/academics/computer-center',
+  path: '/academics/computer-center',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutStudentGrievianceRoute = AboutStudentGrievianceRouteImport.update({
-  id: '/about/student-grieviance',
-  path: '/about/student-grieviance',
+const AcademicsCourseSyllabusRoute = AcademicsCourseSyllabusRouteImport.update({
+  id: '/academics/course-syllabus',
+  path: '/academics/course-syllabus',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutSexualHarassmentRoute = AboutSexualHarassmentRouteImport.update({
-  id: '/about/sexual-harassment',
-  path: '/about/sexual-harassment',
+const AcademicsCoursesRoute = AcademicsCoursesRouteImport.update({
+  id: '/academics/courses',
+  path: '/academics/courses',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutPrincipalRoute = AboutPrincipalRouteImport.update({
-  id: '/about/principal',
-  path: '/about/principal',
+const AcademicsExamPatternRoute = AcademicsExamPatternRouteImport.update({
+  id: '/academics/exam-pattern',
+  path: '/academics/exam-pattern',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutMdirectorRoute = AboutMdirectorRouteImport.update({
-  id: '/about/mdirector',
-  path: '/about/mdirector',
+const AcademicsLibraryRoute = AcademicsLibraryRouteImport.update({
+  id: '/academics/library',
+  path: '/academics/library',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutIcarRoute = AboutIcarRouteImport.update({
-  id: '/about/icar',
-  path: '/about/icar',
+const AcademicsNssRoute = AcademicsNssRouteImport.update({
+  id: '/academics/nss',
+  path: '/academics/nss',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutHostelExecutiveRoute = AboutHostelExecutiveRouteImport.update({
-  id: '/about/hostel-executive',
-  path: '/about/hostel-executive',
+const AcademicsPhysicalEducationRoute =
+  AcademicsPhysicalEducationRouteImport.update({
+    id: '/academics/physical-education',
+    path: '/academics/physical-education',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AcademicsRulesRegulationRoute =
+  AcademicsRulesRegulationRouteImport.update({
+    id: '/academics/rules-regulation',
+    path: '/academics/rules-regulation',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AcademicsSmartClassRoute = AcademicsSmartClassRouteImport.update({
+  id: '/academics/smart-class',
+  path: '/academics/smart-class',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutChairmanRoute = AboutChairmanRouteImport.update({
-  id: '/about/chairman',
-  path: '/about/chairman',
+const AcademicsSportsRoute = AcademicsSportsRouteImport.update({
+  id: '/academics/sports',
+  path: '/academics/sports',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutBoardOfStudiesRoute = AboutBoardOfStudiesRouteImport.update({
-  id: '/about/board-of-studies',
-  path: '/about/board-of-studies',
+const AcademicsYogaRoute = AcademicsYogaRouteImport.update({
+  id: '/academics/yoga',
+  path: '/academics/yoga',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutApprovalsRoute = AboutApprovalsRouteImport.update({
-  id: '/about/approvals',
-  path: '/about/approvals',
+const BlogDetailsSlugRoute = BlogDetailsSlugRouteImport.update({
+  id: '/blog-details/$slug',
+  path: '/blog-details/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutAntiRaggingRoute = AboutAntiRaggingRouteImport.update({
-  id: '/about/anti-ragging',
-  path: '/about/anti-ragging',
+const DivisionsAgricultureEngineeringRoute =
+  DivisionsAgricultureEngineeringRouteImport.update({
+    id: '/divisions/agriculture-engineering',
+    path: '/divisions/agriculture-engineering',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DivisionsCropImprovementRoute =
+  DivisionsCropImprovementRouteImport.update({
+    id: '/divisions/crop-improvement',
+    path: '/divisions/crop-improvement',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DivisionsCropManagementRoute = DivisionsCropManagementRouteImport.update({
+  id: '/divisions/crop-management',
+  path: '/divisions/crop-management',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DivisionsHorticultureRoute = DivisionsHorticultureRouteImport.update({
+  id: '/divisions/horticulture',
+  path: '/divisions/horticulture',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DivisionsPlantProtectionRoute =
+  DivisionsPlantProtectionRouteImport.update({
+    id: '/divisions/plant-protection',
+    path: '/divisions/plant-protection',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DivisionsSocialScienceRoute = DivisionsSocialScienceRouteImport.update({
+  id: '/divisions/social-science',
+  path: '/divisions/social-science',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacultyRajakumariMalligaRoute =
+  FacultyRajakumariMalligaRouteImport.update({
+    id: '/faculty_/rajakumari-malliga',
+    path: '/faculty/rajakumari-malliga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FarmsForestCropsRoute = FarmsForestCropsRouteImport.update({
+  id: '/farms/forest-crops',
+  path: '/farms/forest-crops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FarmsHorticultureRoute = FarmsHorticultureRouteImport.update({
+  id: '/farms/horticulture',
+  path: '/farms/horticulture',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FarmsLivestockRoute = FarmsLivestockRouteImport.update({
+  id: '/farms/livestock',
+  path: '/farms/livestock',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FarmsNorthRoute = FarmsNorthRouteImport.update({
+  id: '/farms/north',
+  path: '/farms/north',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FarmsSeedProductionRoute = FarmsSeedProductionRouteImport.update({
+  id: '/farms/seed-production',
+  path: '/farms/seed-production',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FarmsSouthRoute = FarmsSouthRouteImport.update({
+  id: '/farms/south',
+  path: '/farms/south',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FarmsWeatherRoute = FarmsWeatherRouteImport.update({
+  id: '/farms/weather',
+  path: '/farms/weather',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifeCulturalsRoute = LifeCulturalsRouteImport.update({
+  id: '/life/culturals',
+  path: '/life/culturals',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifeEventPhotosRoute = LifeEventPhotosRouteImport.update({
+  id: '/life/event-photos',
+  path: '/life/event-photos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifeEventsRoute = LifeEventsRouteImport.update({
+  id: '/life/events',
+  path: '/life/events',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifeFeePaymentRoute = LifeFeePaymentRouteImport.update({
+  id: '/life/fee-payment',
+  path: '/life/fee-payment',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifeHostelRoute = LifeHostelRouteImport.update({
+  id: '/life/hostel',
+  path: '/life/hostel',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifeLaboratoriesRoute = LifeLaboratoriesRouteImport.update({
+  id: '/life/laboratories',
+  path: '/life/laboratories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifeNewsletterRoute = LifeNewsletterRouteImport.update({
+  id: '/life/newsletter',
+  path: '/life/newsletter',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifePlacementRoute = LifePlacementRouteImport.update({
+  id: '/life/placement',
+  path: '/life/placement',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LifeSportsRoute = LifeSportsRouteImport.update({
+  id: '/life/sports',
+  path: '/life/sports',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -754,39 +754,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/timeline': {
-      id: '/timeline'
-      path: '/timeline'
-      fullPath: '/timeline'
-      preLoaderRoute: typeof TimelineRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/location': {
-      id: '/location'
-      path: '/location'
-      fullPath: '/location'
-      preLoaderRoute: typeof LocationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/gallery': {
-      id: '/gallery'
-      path: '/gallery'
-      fullPath: '/gallery'
-      preLoaderRoute: typeof GalleryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/faculty': {
-      id: '/faculty'
-      path: '/faculty'
-      fullPath: '/faculty'
-      preLoaderRoute: typeof FacultyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog': {
@@ -796,11 +768,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faculty': {
+      id: '/faculty'
+      path: '/faculty'
+      fullPath: '/faculty'
+      preLoaderRoute: typeof FacultyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/location': {
+      id: '/location'
+      path: '/location'
+      fullPath: '/location'
+      preLoaderRoute: typeof LocationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/timeline': {
+      id: '/timeline'
+      path: '/timeline'
+      fullPath: '/timeline'
+      preLoaderRoute: typeof TimelineRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about/': {
@@ -810,319 +810,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/life/sports': {
-      id: '/life/sports'
-      path: '/life/sports'
-      fullPath: '/life/sports'
-      preLoaderRoute: typeof LifeSportsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/life/placement': {
-      id: '/life/placement'
-      path: '/life/placement'
-      fullPath: '/life/placement'
-      preLoaderRoute: typeof LifePlacementRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/life/newsletter': {
-      id: '/life/newsletter'
-      path: '/life/newsletter'
-      fullPath: '/life/newsletter'
-      preLoaderRoute: typeof LifeNewsletterRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/life/laboratories': {
-      id: '/life/laboratories'
-      path: '/life/laboratories'
-      fullPath: '/life/laboratories'
-      preLoaderRoute: typeof LifeLaboratoriesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/life/hostel': {
-      id: '/life/hostel'
-      path: '/life/hostel'
-      fullPath: '/life/hostel'
-      preLoaderRoute: typeof LifeHostelRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/life/fee-payment': {
-      id: '/life/fee-payment'
-      path: '/life/fee-payment'
-      fullPath: '/life/fee-payment'
-      preLoaderRoute: typeof LifeFeePaymentRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/life/events': {
-      id: '/life/events'
-      path: '/life/events'
-      fullPath: '/life/events'
-      preLoaderRoute: typeof LifeEventsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/life/event-photos': {
-      id: '/life/event-photos'
-      path: '/life/event-photos'
-      fullPath: '/life/event-photos'
-      preLoaderRoute: typeof LifeEventPhotosRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/life/culturals': {
-      id: '/life/culturals'
-      path: '/life/culturals'
-      fullPath: '/life/culturals'
-      preLoaderRoute: typeof LifeCulturalsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/farms/weather': {
-      id: '/farms/weather'
-      path: '/farms/weather'
-      fullPath: '/farms/weather'
-      preLoaderRoute: typeof FarmsWeatherRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/farms/south': {
-      id: '/farms/south'
-      path: '/farms/south'
-      fullPath: '/farms/south'
-      preLoaderRoute: typeof FarmsSouthRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/farms/seed-production': {
-      id: '/farms/seed-production'
-      path: '/farms/seed-production'
-      fullPath: '/farms/seed-production'
-      preLoaderRoute: typeof FarmsSeedProductionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/farms/north': {
-      id: '/farms/north'
-      path: '/farms/north'
-      fullPath: '/farms/north'
-      preLoaderRoute: typeof FarmsNorthRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/farms/livestock': {
-      id: '/farms/livestock'
-      path: '/farms/livestock'
-      fullPath: '/farms/livestock'
-      preLoaderRoute: typeof FarmsLivestockRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/farms/horticulture': {
-      id: '/farms/horticulture'
-      path: '/farms/horticulture'
-      fullPath: '/farms/horticulture'
-      preLoaderRoute: typeof FarmsHorticultureRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/farms/forest-crops': {
-      id: '/farms/forest-crops'
-      path: '/farms/forest-crops'
-      fullPath: '/farms/forest-crops'
-      preLoaderRoute: typeof FarmsForestCropsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/faculty_/rajakumari-malliga': {
-      id: '/faculty_/rajakumari-malliga'
-      path: '/faculty/rajakumari-malliga'
-      fullPath: '/faculty/rajakumari-malliga'
-      preLoaderRoute: typeof FacultyRajakumariMalligaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/divisions/social-science': {
-      id: '/divisions/social-science'
-      path: '/divisions/social-science'
-      fullPath: '/divisions/social-science'
-      preLoaderRoute: typeof DivisionsSocialScienceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/divisions/plant-protection': {
-      id: '/divisions/plant-protection'
-      path: '/divisions/plant-protection'
-      fullPath: '/divisions/plant-protection'
-      preLoaderRoute: typeof DivisionsPlantProtectionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/divisions/horticulture': {
-      id: '/divisions/horticulture'
-      path: '/divisions/horticulture'
-      fullPath: '/divisions/horticulture'
-      preLoaderRoute: typeof DivisionsHorticultureRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/divisions/crop-management': {
-      id: '/divisions/crop-management'
-      path: '/divisions/crop-management'
-      fullPath: '/divisions/crop-management'
-      preLoaderRoute: typeof DivisionsCropManagementRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/divisions/crop-improvement': {
-      id: '/divisions/crop-improvement'
-      path: '/divisions/crop-improvement'
-      fullPath: '/divisions/crop-improvement'
-      preLoaderRoute: typeof DivisionsCropImprovementRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/divisions/agriculture-engineering': {
-      id: '/divisions/agriculture-engineering'
-      path: '/divisions/agriculture-engineering'
-      fullPath: '/divisions/agriculture-engineering'
-      preLoaderRoute: typeof DivisionsAgricultureEngineeringRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/blog-details/$slug': {
-      id: '/blog-details/$slug'
-      path: '/blog-details/$slug'
-      fullPath: '/blog-details/$slug'
-      preLoaderRoute: typeof BlogDetailsSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/yoga': {
-      id: '/academics/yoga'
-      path: '/academics/yoga'
-      fullPath: '/academics/yoga'
-      preLoaderRoute: typeof AcademicsYogaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/sports': {
-      id: '/academics/sports'
-      path: '/academics/sports'
-      fullPath: '/academics/sports'
-      preLoaderRoute: typeof AcademicsSportsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/smart-class': {
-      id: '/academics/smart-class'
-      path: '/academics/smart-class'
-      fullPath: '/academics/smart-class'
-      preLoaderRoute: typeof AcademicsSmartClassRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/rules-regulation': {
-      id: '/academics/rules-regulation'
-      path: '/academics/rules-regulation'
-      fullPath: '/academics/rules-regulation'
-      preLoaderRoute: typeof AcademicsRulesRegulationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/physical-education': {
-      id: '/academics/physical-education'
-      path: '/academics/physical-education'
-      fullPath: '/academics/physical-education'
-      preLoaderRoute: typeof AcademicsPhysicalEducationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/nss': {
-      id: '/academics/nss'
-      path: '/academics/nss'
-      fullPath: '/academics/nss'
-      preLoaderRoute: typeof AcademicsNssRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/library': {
-      id: '/academics/library'
-      path: '/academics/library'
-      fullPath: '/academics/library'
-      preLoaderRoute: typeof AcademicsLibraryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/exam-pattern': {
-      id: '/academics/exam-pattern'
-      path: '/academics/exam-pattern'
-      fullPath: '/academics/exam-pattern'
-      preLoaderRoute: typeof AcademicsExamPatternRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/courses': {
-      id: '/academics/courses'
-      path: '/academics/courses'
-      fullPath: '/academics/courses'
-      preLoaderRoute: typeof AcademicsCoursesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/course-syllabus': {
-      id: '/academics/course-syllabus'
-      path: '/academics/course-syllabus'
-      fullPath: '/academics/course-syllabus'
-      preLoaderRoute: typeof AcademicsCourseSyllabusRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/computer-center': {
-      id: '/academics/computer-center'
-      path: '/academics/computer-center'
-      fullPath: '/academics/computer-center'
-      preLoaderRoute: typeof AcademicsComputerCenterRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/academics/academic-calendar': {
-      id: '/academics/academic-calendar'
-      path: '/academics/academic-calendar'
-      fullPath: '/academics/academic-calendar'
-      preLoaderRoute: typeof AcademicsAcademicCalendarRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/vision-mission': {
-      id: '/about/vision-mission'
-      path: '/about/vision-mission'
-      fullPath: '/about/vision-mission'
-      preLoaderRoute: typeof AboutVisionMissionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/student-grieviance': {
-      id: '/about/student-grieviance'
-      path: '/about/student-grieviance'
-      fullPath: '/about/student-grieviance'
-      preLoaderRoute: typeof AboutStudentGrievianceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/sexual-harassment': {
-      id: '/about/sexual-harassment'
-      path: '/about/sexual-harassment'
-      fullPath: '/about/sexual-harassment'
-      preLoaderRoute: typeof AboutSexualHarassmentRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/principal': {
-      id: '/about/principal'
-      path: '/about/principal'
-      fullPath: '/about/principal'
-      preLoaderRoute: typeof AboutPrincipalRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/mdirector': {
-      id: '/about/mdirector'
-      path: '/about/mdirector'
-      fullPath: '/about/mdirector'
-      preLoaderRoute: typeof AboutMdirectorRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/icar': {
-      id: '/about/icar'
-      path: '/about/icar'
-      fullPath: '/about/icar'
-      preLoaderRoute: typeof AboutIcarRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/hostel-executive': {
-      id: '/about/hostel-executive'
-      path: '/about/hostel-executive'
-      fullPath: '/about/hostel-executive'
-      preLoaderRoute: typeof AboutHostelExecutiveRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/chairman': {
-      id: '/about/chairman'
-      path: '/about/chairman'
-      fullPath: '/about/chairman'
-      preLoaderRoute: typeof AboutChairmanRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about/board-of-studies': {
-      id: '/about/board-of-studies'
-      path: '/about/board-of-studies'
-      fullPath: '/about/board-of-studies'
-      preLoaderRoute: typeof AboutBoardOfStudiesRouteImport
+    '/about/anti-ragging': {
+      id: '/about/anti-ragging'
+      path: '/about/anti-ragging'
+      fullPath: '/about/anti-ragging'
+      preLoaderRoute: typeof AboutAntiRaggingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about/approvals': {
@@ -1132,11 +824,319 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutApprovalsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/about/anti-ragging': {
-      id: '/about/anti-ragging'
-      path: '/about/anti-ragging'
-      fullPath: '/about/anti-ragging'
-      preLoaderRoute: typeof AboutAntiRaggingRouteImport
+    '/about/board-of-studies': {
+      id: '/about/board-of-studies'
+      path: '/about/board-of-studies'
+      fullPath: '/about/board-of-studies'
+      preLoaderRoute: typeof AboutBoardOfStudiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/chairman': {
+      id: '/about/chairman'
+      path: '/about/chairman'
+      fullPath: '/about/chairman'
+      preLoaderRoute: typeof AboutChairmanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/hostel-executive': {
+      id: '/about/hostel-executive'
+      path: '/about/hostel-executive'
+      fullPath: '/about/hostel-executive'
+      preLoaderRoute: typeof AboutHostelExecutiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/icar': {
+      id: '/about/icar'
+      path: '/about/icar'
+      fullPath: '/about/icar'
+      preLoaderRoute: typeof AboutIcarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/mdirector': {
+      id: '/about/mdirector'
+      path: '/about/mdirector'
+      fullPath: '/about/mdirector'
+      preLoaderRoute: typeof AboutMdirectorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/principal': {
+      id: '/about/principal'
+      path: '/about/principal'
+      fullPath: '/about/principal'
+      preLoaderRoute: typeof AboutPrincipalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/sexual-harassment': {
+      id: '/about/sexual-harassment'
+      path: '/about/sexual-harassment'
+      fullPath: '/about/sexual-harassment'
+      preLoaderRoute: typeof AboutSexualHarassmentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/student-grieviance': {
+      id: '/about/student-grieviance'
+      path: '/about/student-grieviance'
+      fullPath: '/about/student-grieviance'
+      preLoaderRoute: typeof AboutStudentGrievianceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/vision-mission': {
+      id: '/about/vision-mission'
+      path: '/about/vision-mission'
+      fullPath: '/about/vision-mission'
+      preLoaderRoute: typeof AboutVisionMissionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/academic-calendar': {
+      id: '/academics/academic-calendar'
+      path: '/academics/academic-calendar'
+      fullPath: '/academics/academic-calendar'
+      preLoaderRoute: typeof AcademicsAcademicCalendarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/computer-center': {
+      id: '/academics/computer-center'
+      path: '/academics/computer-center'
+      fullPath: '/academics/computer-center'
+      preLoaderRoute: typeof AcademicsComputerCenterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/course-syllabus': {
+      id: '/academics/course-syllabus'
+      path: '/academics/course-syllabus'
+      fullPath: '/academics/course-syllabus'
+      preLoaderRoute: typeof AcademicsCourseSyllabusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/courses': {
+      id: '/academics/courses'
+      path: '/academics/courses'
+      fullPath: '/academics/courses'
+      preLoaderRoute: typeof AcademicsCoursesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/exam-pattern': {
+      id: '/academics/exam-pattern'
+      path: '/academics/exam-pattern'
+      fullPath: '/academics/exam-pattern'
+      preLoaderRoute: typeof AcademicsExamPatternRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/library': {
+      id: '/academics/library'
+      path: '/academics/library'
+      fullPath: '/academics/library'
+      preLoaderRoute: typeof AcademicsLibraryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/nss': {
+      id: '/academics/nss'
+      path: '/academics/nss'
+      fullPath: '/academics/nss'
+      preLoaderRoute: typeof AcademicsNssRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/physical-education': {
+      id: '/academics/physical-education'
+      path: '/academics/physical-education'
+      fullPath: '/academics/physical-education'
+      preLoaderRoute: typeof AcademicsPhysicalEducationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/rules-regulation': {
+      id: '/academics/rules-regulation'
+      path: '/academics/rules-regulation'
+      fullPath: '/academics/rules-regulation'
+      preLoaderRoute: typeof AcademicsRulesRegulationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/smart-class': {
+      id: '/academics/smart-class'
+      path: '/academics/smart-class'
+      fullPath: '/academics/smart-class'
+      preLoaderRoute: typeof AcademicsSmartClassRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/sports': {
+      id: '/academics/sports'
+      path: '/academics/sports'
+      fullPath: '/academics/sports'
+      preLoaderRoute: typeof AcademicsSportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academics/yoga': {
+      id: '/academics/yoga'
+      path: '/academics/yoga'
+      fullPath: '/academics/yoga'
+      preLoaderRoute: typeof AcademicsYogaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog-details/$slug': {
+      id: '/blog-details/$slug'
+      path: '/blog-details/$slug'
+      fullPath: '/blog-details/$slug'
+      preLoaderRoute: typeof BlogDetailsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/divisions/agriculture-engineering': {
+      id: '/divisions/agriculture-engineering'
+      path: '/divisions/agriculture-engineering'
+      fullPath: '/divisions/agriculture-engineering'
+      preLoaderRoute: typeof DivisionsAgricultureEngineeringRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/divisions/crop-improvement': {
+      id: '/divisions/crop-improvement'
+      path: '/divisions/crop-improvement'
+      fullPath: '/divisions/crop-improvement'
+      preLoaderRoute: typeof DivisionsCropImprovementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/divisions/crop-management': {
+      id: '/divisions/crop-management'
+      path: '/divisions/crop-management'
+      fullPath: '/divisions/crop-management'
+      preLoaderRoute: typeof DivisionsCropManagementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/divisions/horticulture': {
+      id: '/divisions/horticulture'
+      path: '/divisions/horticulture'
+      fullPath: '/divisions/horticulture'
+      preLoaderRoute: typeof DivisionsHorticultureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/divisions/plant-protection': {
+      id: '/divisions/plant-protection'
+      path: '/divisions/plant-protection'
+      fullPath: '/divisions/plant-protection'
+      preLoaderRoute: typeof DivisionsPlantProtectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/divisions/social-science': {
+      id: '/divisions/social-science'
+      path: '/divisions/social-science'
+      fullPath: '/divisions/social-science'
+      preLoaderRoute: typeof DivisionsSocialScienceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faculty_/rajakumari-malliga': {
+      id: '/faculty_/rajakumari-malliga'
+      path: '/faculty/rajakumari-malliga'
+      fullPath: '/faculty/rajakumari-malliga'
+      preLoaderRoute: typeof FacultyRajakumariMalligaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/farms/forest-crops': {
+      id: '/farms/forest-crops'
+      path: '/farms/forest-crops'
+      fullPath: '/farms/forest-crops'
+      preLoaderRoute: typeof FarmsForestCropsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/farms/horticulture': {
+      id: '/farms/horticulture'
+      path: '/farms/horticulture'
+      fullPath: '/farms/horticulture'
+      preLoaderRoute: typeof FarmsHorticultureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/farms/livestock': {
+      id: '/farms/livestock'
+      path: '/farms/livestock'
+      fullPath: '/farms/livestock'
+      preLoaderRoute: typeof FarmsLivestockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/farms/north': {
+      id: '/farms/north'
+      path: '/farms/north'
+      fullPath: '/farms/north'
+      preLoaderRoute: typeof FarmsNorthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/farms/seed-production': {
+      id: '/farms/seed-production'
+      path: '/farms/seed-production'
+      fullPath: '/farms/seed-production'
+      preLoaderRoute: typeof FarmsSeedProductionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/farms/south': {
+      id: '/farms/south'
+      path: '/farms/south'
+      fullPath: '/farms/south'
+      preLoaderRoute: typeof FarmsSouthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/farms/weather': {
+      id: '/farms/weather'
+      path: '/farms/weather'
+      fullPath: '/farms/weather'
+      preLoaderRoute: typeof FarmsWeatherRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/culturals': {
+      id: '/life/culturals'
+      path: '/life/culturals'
+      fullPath: '/life/culturals'
+      preLoaderRoute: typeof LifeCulturalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/event-photos': {
+      id: '/life/event-photos'
+      path: '/life/event-photos'
+      fullPath: '/life/event-photos'
+      preLoaderRoute: typeof LifeEventPhotosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/events': {
+      id: '/life/events'
+      path: '/life/events'
+      fullPath: '/life/events'
+      preLoaderRoute: typeof LifeEventsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/fee-payment': {
+      id: '/life/fee-payment'
+      path: '/life/fee-payment'
+      fullPath: '/life/fee-payment'
+      preLoaderRoute: typeof LifeFeePaymentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/hostel': {
+      id: '/life/hostel'
+      path: '/life/hostel'
+      fullPath: '/life/hostel'
+      preLoaderRoute: typeof LifeHostelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/laboratories': {
+      id: '/life/laboratories'
+      path: '/life/laboratories'
+      fullPath: '/life/laboratories'
+      preLoaderRoute: typeof LifeLaboratoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/newsletter': {
+      id: '/life/newsletter'
+      path: '/life/newsletter'
+      fullPath: '/life/newsletter'
+      preLoaderRoute: typeof LifeNewsletterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/placement': {
+      id: '/life/placement'
+      path: '/life/placement'
+      fullPath: '/life/placement'
+      preLoaderRoute: typeof LifePlacementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/life/sports': {
+      id: '/life/sports'
+      path: '/life/sports'
+      fullPath: '/life/sports'
+      preLoaderRoute: typeof LifeSportsRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
